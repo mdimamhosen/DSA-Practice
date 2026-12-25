@@ -64,9 +64,9 @@
     "ostream": "cpp",
     "iostream": "cpp"
   },
-  "task.allowAutomaticTasks": true,
   "debug.openDebug": "neverOpen",
   "terminal.integrated.inheritEnv": false,
+  "task.allowAutomaticTasks": true,
   "tasks": {
     "label": "lint on open",
     "type": "shell",
